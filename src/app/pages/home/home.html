@@ -1,0 +1,28 @@
+<h2>Itinerary Home Page</h2>
+
+<label><b>Select Destination:</b></label><br /><br />
+
+<select [(ngModel)]="selectedDestination">
+  <option value="">-- Select --</option>
+  <option *ngFor="let d of destinations" [value]="d">
+    {{ d }}
+  </option>
+</select>
+
+<hr />
+
+<p *ngIf="selectedDestination === ''">
+  Please select a destination to view itinerary packages.
+</p>
+
+<!-- Loop over filtered itineraries -->
+<div *ngFor="let pkg of filteredItineraries" class="package-card">
+  <h3>{{ pkg.country }} - {{ pkg.place }}</h3>
+  <p><b>Food Preference:</b> {{ pkg.food }}</p>
+  <p><b>Activity:</b> {{ pkg.activity }}</p>
+  <p><b>Hotel Details:</b> {{ pkg.hotel }}</p>
+  <p><b>Flight Charges:</b> ₹{{ pkg.flight }}</p>
+  <p><b>Total Package Cost:</b> ₹{{ pkg.total }}</p>
+
+  <button (click)="addToCart(pkg)">Add to Cart</button>
+</div>

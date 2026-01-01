@@ -1,0 +1,74 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    margin: 20px;
+    color: #333;
+}
+
+
+h2 {
+    text-align: center;
+    color: #2c3e50;
+}
+
+.cart-item {
+  border: 1px solid #ccc;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+}
+
+.delete-btn {
+  background-color: #ff4d4d;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.home-btn {
+  margin-bottom: 15px;
+  background-color: #555;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.cart-item h3 {
+    margin-top: 0;
+    color: #305478;
+}
+
+h3 {
+    text-align: right;
+    color: #e74c3c;
+    margin-top: 20px;
+}
+
+.empty-msg {
+  font-size: 1.1rem;
+  color: #777;
+  margin-top: 20px;
+}
+
+.pay-btn {
+  margin-top: 20px;
+  padding: 12px 28px;
+  font-size: 16px;
+  font-weight: bold;
+  background: linear-gradient(90deg, #ff758c, #ff7eb3);
+  color: white;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  
+}
+
+.pay-btn:hover {
+  background: linear-gradient(90deg, #ff5f7e, #ff6fa8);
+}

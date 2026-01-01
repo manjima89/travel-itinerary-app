@@ -1,0 +1,26 @@
+<h2>Cart & Summary Page</h2>
+
+<button class="pay-btn" (click)="goHome()">← Back to Home</button><br>
+
+<p *ngIf="cartItems.length === 0">
+  Your cart is empty. Please add a package.
+</p>
+
+<div *ngFor="let item of cartItems; let i = index" class="cart-item">
+  <h3>{{ item.country }} - {{ item.place }}</h3>
+  <p><b>Food:</b> {{ item.food }}</p>
+  <p><b>Activity:</b> {{ item.activity }}</p>
+  <p><b>Hotel:</b> {{ item.hotel }}</p>
+  <p><b>Flight:</b> ₹{{ item.flight }}</p>
+  <p><b>Total:</b> ₹{{ item.total }}</p>
+
+  <button class="pay-btn" (click)="removeItem(i)">Delete</button>
+</div>
+
+<h3 *ngIf="cartItems.length > 0">
+  Grand Total: ₹{{ totalAmount }}
+</h3>
+
+<button class="pay-btn" *ngIf="cartItems.length > 0">
+  Proceed to Pay
+</button>
